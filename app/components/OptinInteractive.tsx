@@ -61,14 +61,15 @@ export function OptinModal({
           <>
             <div className="mb-5 text-center">
               <span className="inline-block rounded-full border border-[#E5BE4B]/40 bg-[#E5BE4B]/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#F3D574]">
-                Free Brochure &amp; Live Orientation
+                Special ₹299 • 1:1 Strategy Session
               </span>
               <h3 className="mt-3 font-display text-2xl font-extrabold text-white">
-                Join Traders Trusted Academy
+                Book Your 1:1 Trading Session
               </h3>
               <p className="mt-1.5 text-sm text-gray-300">
-                Get our updated Free Market Analysis E-book, Course Brochure &amp;
-                reserve your seat with Bharat Sharma.
+                Reserve your 1-on-1 trading audit &amp; strategy session for
+                just ₹299—plus get our Free Market Analysis E-book &amp;
+                Brochure.
               </p>
             </div>
 
@@ -157,7 +158,7 @@ export function OptinModal({
                 type="submit"
                 className="btn-gold mt-2 w-full rounded-lg px-5 py-3.5 text-sm sm:text-base font-extrabold tracking-tight cursor-pointer"
               >
-                Submit &amp; Get Free Brochure + Orientation →
+                Book My 1:1 Session — Just ₹299 →
               </button>
 
               <p className="text-center text-[11px] text-gray-400">
@@ -351,7 +352,7 @@ export function StickyBottomBar({ onCtaClick }: { onCtaClick: () => void }) {
             </div>
           </div>
           <span className="hidden md:inline-block text-xs text-gray-300 border-l border-white/15 pl-4">
-            First 3 Students Get Free Prop-Firm Account Bonus
+            Special ₹299 1:1 Session • Free Prop-Firm Bonus
           </span>
         </div>
 
@@ -360,7 +361,7 @@ export function StickyBottomBar({ onCtaClick }: { onCtaClick: () => void }) {
           onClick={onCtaClick}
           className="btn-gold shrink-0 rounded-lg px-4 sm:px-6 py-2.5 font-display text-xs sm:text-sm font-extrabold cursor-pointer"
         >
-          Book Now — Just ₹299 →
+          Book 1:1 Session — ₹299 →
         </button>
       </div>
     </div>

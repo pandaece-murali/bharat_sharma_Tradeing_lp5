@@ -209,11 +209,11 @@ export const PROOF_HIGHLIGHTS = [
 ];
 
 export const ORIENTATION_OUTCOMES = [
-  "See The 1 Wave Analysis Setup that works across Stocks, Forex, Crypto, Gold & Indices.",
-  "Learn how institutions use Liquidity Pools & Demand/Supply Zones to time entries.",
-  "Get a step-by-step Prop-Firm Preparation & Risk Management roadmap (FTMO, The 5%ers & more).",
-  "Choose your ideal track: Offline Live Desk, Online Live Classes, or Self-Paced Video Course.",
-  "Receive our Updated Free E-book & Market Analysis Course Brochure straight to your email.",
+  "Get a 1-on-1 audit of your current trades, mistakes, and risk management.",
+  "Learn The 1 Wave Analysis Setup that works across Stocks, Forex, Crypto, Gold & Indices.",
+  "Spot institutional Liquidity Pools & Demand/Supply Zones to time precision entries.",
+  "Receive a custom Prop-Firm Preparation roadmap (FTMO, The 5%ers, MyForexFunds).",
+  "Get our Updated Free E-book & Course Brochure plus your ideal Offline/Online/Video track.",
 ];
 
 export const FAQS = [

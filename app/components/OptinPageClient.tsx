@@ -82,7 +82,7 @@ export default function OptinPageClient() {
                 onClick={() => openModal("Online")}
                 className="btn-gold inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 text-xs font-extrabold cursor-pointer"
               >
-                <span>Book Seat — ₹299</span>
+                <span>Book 1:1 Session — ₹299</span>
                 <ArrowRightIcon className="w-3.5 h-3.5" />
               </button>
             </div>
@@ -91,7 +91,7 @@ export default function OptinPageClient() {
           {/* Pill Badge */}
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#E5BE4B]/40 bg-[#E5BE4B]/10 px-4 py-1 text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-[#F3D574]">
             <SparklesIcon className="w-3.5 h-3.5" />
-            <span>Trusted — Practical — Proven</span>
+            <span>Special Offer • ₹299 1:1 Trading Strategy Session</span>
           </div>
 
           {/* Headline */}
@@ -154,7 +154,7 @@ export default function OptinPageClient() {
                 onClick={() => openModal("Online")}
                 className="btn-gold inline-flex w-full sm:w-auto flex-1 items-center justify-center gap-2 rounded-lg px-6 py-4 font-display text-base sm:text-lg font-extrabold cursor-pointer"
               >
-                <span>Join TTA Pro Now — Just ₹299</span>
+                <span>Book 1:1 Strategy Session — Just ₹299</span>
                 <ArrowRightIcon className="w-5 h-5" />
               </button>
               <a
@@ -767,7 +767,7 @@ export default function OptinPageClient() {
       <section className="bg-[#080808] border-t border-white/10 px-4 pt-16 pb-24 text-white">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight">
-            In This Live Market Orientation —{" "}
+            In This 30-Minute 1:1 Session —{" "}
             <span className="text-[#F3D574]">You Will:</span>
           </h2>
 
@@ -787,7 +787,7 @@ export default function OptinPageClient() {
           <Reveal className="mt-12 text-center">
             <div className="space-y-2 text-sm sm:text-base font-medium text-gray-200">
               <p>
-                Live Market Orientation with Bharat Sharma{" "}
+                30-Minute 1:1 Trading Audit &amp; Strategy Session{" "}
                 <span className="font-bold text-red-500">₹5,000/-</span>
               </p>
               <p>
@@ -820,7 +820,7 @@ export default function OptinPageClient() {
               onClick={() => openModal("Online")}
               className="btn-gold mt-7 inline-flex w-full max-w-lg items-center justify-center gap-2 rounded-lg px-6 py-4 font-display text-sm sm:text-base font-extrabold cursor-pointer"
             >
-              <span>Join TTA Pro Live Orientation — Just ₹299</span>
+              <span>Book Your 1:1 Strategy Session — Just ₹299</span>
               <ArrowRightIcon className="w-5 h-5" />
             </button>
             <p className="mt-3 inline-flex items-center justify-center gap-1.5 text-xs text-gray-400">
